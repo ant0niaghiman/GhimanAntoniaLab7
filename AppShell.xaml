@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell Shell.FlyoutBehavior="Disabled" x:Class="GhimanAntoniaLab7.AppShell" xmlns="http://schemas.microsoft.com/dotnet/2021/maui" xmlns:local="clr-namespace:GhimanAntoniaLab7" xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <TabBar>
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" Title="Welcome"/>
+        <ShellContent ContentTemplate="{DataTemplate local:AboutPage}" Title="About"/>
+        <ShellContent ContentTemplate="{DataTemplate local:ListEntryPage}" Title="My Shopping Lists" />
+    </TabBar>
+
+</Shell>
+       
